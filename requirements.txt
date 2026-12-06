@@ -1,0 +1,4 @@
+aiogram
+aiohttp
+aiorocket2
+flask
